@@ -96,8 +96,6 @@ Git | GitHub | VS Code | Postman | Jupyter Notebook | Vite
 
 ---
 
-## 🤝 Connect With Me
-
 
 ## 🤝 Connect With Me
 
