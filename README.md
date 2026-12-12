@@ -98,7 +98,18 @@ Git | GitHub | VS Code | Postman | Jupyter Notebook | Vite
 
 ## 🤝 Connect With Me
 
-\<p>   \<a href="[https://github.com/Bani-singh](https://github.com/Bani-singh)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<!-- Add your LinkedIn profile URL here --> \</p>
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Bani-singh" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/bani-singh-831421366/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
 
 ---
 
