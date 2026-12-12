@@ -57,7 +57,7 @@ Git | GitHub | VS Code | Postman | Jupyter Notebook | Vite
 - Developed an interactive image generation application.
 - Designed a user-friendly interface for image creation.
 - Focused on integrating AI-powered image generation functionality.
-- **Tech Stack:** Add the technologies used in your implementation.
+- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Clipdrop API.
 
 ### 3. AI-Based Chatbot
 
@@ -71,7 +71,7 @@ Git | GitHub | VS Code | Postman | Jupyter Notebook | Vite
 - Developed a full-stack employee management application.
 - Provides functionality for managing employee information and records.
 - Designed to simplify employee data management.
-- **Tech Stack:** Add the technologies used in your implementation.
+- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS 
 
 ---
 
